@@ -1,0 +1,12 @@
+{
+  "dataset": "SnappFood user comments (official ParsBERT split)",
+  "n_train": 56700,
+  "features": "word 1-2 grams + char_wb 3-5 grams",
+  "classifier": "LogisticRegression(alpha=0.25, solver=lbfgs)",
+  "dev_metrics": {
+    "accuracy": 0.8579365079365079,
+    "macro_f1": 0.8577677607983935
+  },
+  "model_type": "tfidf_logreg",
+  "normalization": "hazm+persian-char-maps"
+}

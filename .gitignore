@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+src/*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and caches (downloaded at runtime)
+data/raw/
+data/processed/
+.cache/
+huggingface/
+*.zip
+
+# Large transformer weights (downloaded from Hugging Face)
+models/transformer/
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# Local environment
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Gradio
+.gradio/
+flagged/
