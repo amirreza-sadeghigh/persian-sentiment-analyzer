@@ -1,0 +1,103 @@
+{
+  "dataset": {
+    "name": "SnappFood Persian user comments",
+    "source": "Official split released with ParsBERT (HooshvareLab)",
+    "hf_model": "HooshvareLab/bert-fa-base-uncased-sentiment-snappfood",
+    "split": "test",
+    "n_samples": 7000,
+    "label_definition": {
+      "positive": "HAPPY",
+      "negative": "SAD"
+    }
+  },
+  "baseline": {
+    "name": "Hazm + TF-IDF + logistic regression",
+    "accuracy": 0.8597142857142858,
+    "macro_f1": 0.8596481083652178,
+    "macro_precision": 0.860394003514874,
+    "macro_recall": 0.8597142857142857,
+    "confusion_matrix": [
+      [
+        3085,
+        415
+      ],
+      [
+        567,
+        2933
+      ]
+    ],
+    "n_samples": 7000,
+    "classification_report": {
+      "negative": {
+        "precision": 0.8447426067907996,
+        "recall": 0.8814285714285715,
+        "f1-score": 0.8626957494407159,
+        "support": 3500.0
+      },
+      "positive": {
+        "precision": 0.8760454002389486,
+        "recall": 0.838,
+        "f1-score": 0.8566004672897196,
+        "support": 3500.0
+      },
+      "accuracy": 0.8597142857142858,
+      "macro avg": {
+        "precision": 0.860394003514874,
+        "recall": 0.8597142857142857,
+        "f1-score": 0.8596481083652178,
+        "support": 7000.0
+      },
+      "weighted avg": {
+        "precision": 0.8603940035148742,
+        "recall": 0.8597142857142858,
+        "f1-score": 0.8596481083652178,
+        "support": 7000.0
+      }
+    }
+  },
+  "transformer": {
+    "name": "HooshvareLab/bert-fa-base-uncased-sentiment-snappfood",
+    "accuracy": 0.8761428571428571,
+    "macro_f1": 0.8760524994149306,
+    "macro_precision": 0.8772428974317682,
+    "macro_recall": 0.8761428571428571,
+    "confusion_matrix": [
+      [
+        3161,
+        339
+      ],
+      [
+        528,
+        2972
+      ]
+    ],
+    "n_samples": 7000,
+    "classification_report": {
+      "negative": {
+        "precision": 0.8568717809704527,
+        "recall": 0.9031428571428571,
+        "f1-score": 0.8793990819307275,
+        "support": 3500.0
+      },
+      "positive": {
+        "precision": 0.8976140138930837,
+        "recall": 0.8491428571428571,
+        "f1-score": 0.8727059168991338,
+        "support": 3500.0
+      },
+      "accuracy": 0.8761428571428571,
+      "macro avg": {
+        "precision": 0.8772428974317682,
+        "recall": 0.8761428571428571,
+        "f1-score": 0.8760524994149306,
+        "support": 7000.0
+      },
+      "weighted avg": {
+        "precision": 0.8772428974317681,
+        "recall": 0.8761428571428571,
+        "f1-score": 0.8760524994149307,
+        "support": 7000.0
+      }
+    }
+  }
+}
